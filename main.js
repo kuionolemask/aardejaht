@@ -23,17 +23,17 @@ const map = [
     "###########",
 ]
 
-const board = document.getElementById("board");
-const cell = document.createElement("div");
-cell.className = "cell";
-board.appendChild(cell);
 
+const board = document.getElementById("board");
+board.style.gridTemplateColumns = `repeat(${map[0].length}, 50px)`;
 for (let y = 0; y < map.length; y++) {
     let row = map[y];
     console.log(row);
 
     for (let x = 0; x < row.length; x++) {
-        let tile = row[x];   
-        console.log("x = " + x + " y = " + y + " : " + tile);
+        let tile = row[x]; 
+const cell = document.createElement("div");
+cell.className = "cell";
+board.appendChild(cell);
     }
 }
