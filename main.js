@@ -23,6 +23,11 @@ const map = [
     "###########",
 ]
 
+const board = document.getElementById("board");
+const cell = document.createElement("div");
+cell.className = "cell";
+board.appendChild(cell);
+
 for (let y = 0; y < map.length; y++) {
     let row = map[y];
     console.log(row);
