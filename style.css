@@ -2,13 +2,13 @@
 
 body {
   font-family: system-ui, sans-serif;
-  text-align: centre;
+  text-align: center;
   color: #000000;
-  background-color: #00FFFF;
+  background-color: #ffc400;
 }
 
 h1 {
-  color: #ffc400;
+  color: #6f0050;
   font-size: 20px;
 }
 
