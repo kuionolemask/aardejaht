@@ -5,7 +5,7 @@ const playerName = "peeter";
 console.log(playerName);
 
 let playerX = 2;
-let playerY = 0;
+let playerY = 1;
 
 console.log(playerName + " on asukohal x= " + playerX + " y= " + playerY);
 
@@ -41,6 +41,9 @@ for (let y = 0; y < map.length; y++) {
     
     if (tile === "T") {
         cell.textContent = "💰";
+    }
+    if (x === playerX && y === playerY) {
+        cell.textContent = "🤪";
     }
     board.appendChild(cell);
 }
